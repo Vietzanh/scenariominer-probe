@@ -2,7 +2,9 @@
 
 Workspace phân tích dataset cho đề tài nhóm **ADAS-24 ScenarioMiner**: khai thác tình huống (cut-in, hard braking,
 pedestrian crossing, …) từ log lái thực → kịch bản logic có tham số → OpenSCENARIO (`.xosc`/`.xodr`) chạy trên esmini.
-Thư mục này **không phải repo git**; là nơi chứa dataset, code thử nghiệm (`scenario_probe/`) và kết quả (`processed/`).
+Thư mục này là nơi chứa dataset, code thử nghiệm (`scenario_probe/`) và kết quả (`processed/`). Từ 2026-11-28 là
+**repo git** (nhánh `main`, remote `origin` = `github.com/Vietzanh/scenariominer-probe`, private) nhưng `.gitignore`
+dạng **whitelist**: chỉ code, file `.md`, `requirements.txt` và kết quả nhỏ (`processed/<ds>/{events.csv, summary.json, fig_*.png}`, `dataset_stats.*`). Dataset / output nặng không bao giờ commit; thêm file mới ở gốc phải mở whitelist.
 Giao tiếp với người dùng bằng **tiếng Việt**.
 
 ## Bố cục
