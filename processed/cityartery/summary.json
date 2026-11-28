@@ -1,0 +1,104 @@
+{
+ "scenes": 5,
+ "actors_raw": 7836,
+ "actors_out(after split)": 7822,
+ "actors_dropped": 103,
+ "dropped_by_reason": {
+  "speed_implausible": 15,
+  "too_short": 88
+ },
+ "tracks_split": 6,
+ "actors_with_fix": {
+  "yaw_from_motion": 7311,
+  "dims_default": 7822,
+  "bad_frames_flagged": 216,
+  "relabel_ped_to_bicycle": 178,
+  "split_jump": 7,
+  "yaw_flip_fixed": 83,
+  "noisy_track_smoothed": 57
+ },
+ "scenes_with_>=1_dropped_actor (scene kept)": 5,
+ "scenes_without_any_usable_actor": 0,
+ "events": {
+  "hard_braking": {
+   "count": 202,
+   "scenes_with_event": 5,
+   "by_subject_type": {
+    "car": 158,
+    "truck": 39,
+    "bus": 4,
+    "motorcycle": 1
+   },
+   "by_other_type": {
+    "car": 67,
+    "truck": 6,
+    "motorcycle": 1,
+    "bus": 1
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 202,
+   "param_median": {
+    "v_start": 7.15,
+    "a_min": -4.01,
+    "dv": 4.12,
+    "gap_m": 14.24,
+    "thw_s": 1.93
+   }
+  },
+  "cut_in": {
+   "count": 1387,
+   "scenes_with_event": 5,
+   "by_subject_type": {
+    "car": 1075,
+    "motorcycle": 159,
+    "truck": 142,
+    "bus": 10,
+    "tricycle": 1
+   },
+   "by_other_type": {
+    "car": 1129,
+    "motorcycle": 129,
+    "truck": 118,
+    "bus": 11
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 1387,
+   "unique_manoeuvres(cutter,time)": 1370,
+   "param_median": {
+    "v_start": 7.0,
+    "gap_m": 6.49,
+    "thw_s": 1.02,
+    "ttc_min_s": 6.27
+   }
+  },
+  "pedestrian_crossing": {
+   "count": 421,
+   "scenes_with_event": 4,
+   "by_subject_type": {
+    "car": 351,
+    "motorcycle": 48,
+    "truck": 21,
+    "bus": 1
+   },
+   "by_other_type": {
+    "pedestrian": 421
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 421,
+   "unique_pedestrians": 166,
+   "by_category": {
+    "stopped_vehicle": 360,
+    "path_conflict": 61
+   },
+   "param_median": {
+    "v_start": 0.0,
+    "gap_m": 4.92,
+    "pet_s": 2.95
+   }
+  }
+ },
+ "runtime_s": 452.5
+}

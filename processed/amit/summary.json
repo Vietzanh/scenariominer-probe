@@ -1,0 +1,95 @@
+{
+ "scenes": 4,
+ "actors_raw": 7938,
+ "actors_out(after split)": 7939,
+ "actors_dropped": 1,
+ "dropped_by_reason": {
+  "too_short": 1
+ },
+ "tracks_split": 2,
+ "actors_with_fix": {
+  "noisy_track_smoothed": 4362,
+  "parked": 2466,
+  "bad_frames_flagged": 19,
+  "yaw_flip_fixed": 42,
+  "type_size_mismatch": 131,
+  "yaw_from_motion": 5,
+  "yaw_frames_fixed": 2,
+  "split_jump": 3,
+  "relabel_ped_to_bicycle": 2
+ },
+ "scenes_with_>=1_dropped_actor (scene kept)": 1,
+ "scenes_without_any_usable_actor": 0,
+ "events": {
+  "hard_braking": {
+   "count": 19,
+   "scenes_with_event": 4,
+   "by_subject_type": {
+    "motorcycle": 11,
+    "car": 8
+   },
+   "by_other_type": {
+    "motorcycle": 5,
+    "car": 2
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 19,
+   "param_median": {
+    "v_start": 7.79,
+    "a_min": -3.29,
+    "dv": 4.91,
+    "gap_m": 16.7,
+    "thw_s": 2.16
+   }
+  },
+  "cut_in": {
+   "count": 416,
+   "scenes_with_event": 4,
+   "by_subject_type": {
+    "motorcycle": 285,
+    "car": 130,
+    "bus": 1
+   },
+   "by_other_type": {
+    "motorcycle": 338,
+    "car": 78
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 416,
+   "unique_manoeuvres(cutter,time)": 406,
+   "param_median": {
+    "v_start": 6.4,
+    "gap_m": 6.5,
+    "thw_s": 1.2,
+    "ttc_min_s": 2.5
+   }
+  },
+  "pedestrian_crossing": {
+   "count": 79,
+   "scenes_with_event": 4,
+   "by_subject_type": {
+    "motorcycle": 58,
+    "car": 21
+   },
+   "by_other_type": {
+    "pedestrian": 79
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 79,
+   "unique_pedestrians": 49,
+   "by_category": {
+    "stopped_vehicle": 55,
+    "path_conflict": 24
+   },
+   "param_median": {
+    "v_start": 0.05,
+    "gap_m": 4.24,
+    "pet_s": 2.9
+   }
+  }
+ },
+ "runtime_s": 251.7
+}

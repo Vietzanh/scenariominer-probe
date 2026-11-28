@@ -1,0 +1,121 @@
+{
+ "scenes": 8264,
+ "actors_raw": 460229,
+ "actors_out(after split)": 459556,
+ "actors_dropped": 788,
+ "dropped_by_reason": {
+  "ghost_duplicate": 488,
+  "speed_implausible": 30,
+  "rider_as_pedestrian": 29,
+  "too_short": 241
+ },
+ "tracks_split": 26,
+ "actors_with_fix": {
+  "dims_default": 390733,
+  "parked": 101861,
+  "noisy_track_smoothed": 127211,
+  "yaw_from_motion": 31319,
+  "yaw_flip_fixed": 17745,
+  "yaw_frames_fixed": 4665,
+  "bad_frames_flagged": 10251,
+  "relabel_ped_to_bicycle": 622,
+  "noisy_kinematics": 1366,
+  "split_jump": 29
+ },
+ "scenes_with_>=1_dropped_actor (scene kept)": 527,
+ "scenes_without_any_usable_actor": 0,
+ "ego_actors_dropped": 0,
+ "ego_fixes": {
+  "dims_default": 8264,
+  "noisy_track_smoothed(w=21,sigma=0.04)": 178,
+  "parked": 1500,
+  "noisy_track_smoothed(w=21,sigma=0.03)": 334,
+  "bad_frames_flagged x1": 496,
+  "bad_frames_flagged x2": 379,
+  "bad_frames_flagged x4": 98,
+  "bad_frames_flagged x7": 14,
+  "bad_frames_flagged x3": 228,
+  "bad_frames_flagged x5": 54,
+  "bad_frames_flagged x6": 44,
+  "yaw_from_motion(inconsistent)": 2,
+  "bad_frames_flagged x10": 3,
+  "bad_frames_flagged x8": 4,
+  "noisy_track_smoothed(w=21,sigma=0.05)": 1,
+  "bad_frames_flagged x12": 1
+ },
+ "events": {
+  "hard_braking": {
+   "count": 2870,
+   "scenes_with_event": 2160,
+   "by_subject_type": {
+    "car": 2696,
+    "bus": 150,
+    "motorcycle": 24
+   },
+   "by_other_type": {
+    "car": 677,
+    "bus": 12,
+    "motorcycle": 3
+   },
+   "subject_is_ego": 85,
+   "other_is_ego": 0,
+   "events_without_ego": 2785,
+   "param_median": {
+    "v_start": 7.95,
+    "a_min": -4.11,
+    "dv": 4.2,
+    "gap_m": 14.36,
+    "thw_s": 2.12
+   }
+  },
+  "cut_in": {
+   "count": 874,
+   "scenes_with_event": 710,
+   "by_subject_type": {
+    "car": 853,
+    "bus": 11,
+    "motorcycle": 10
+   },
+   "by_other_type": {
+    "car": 851,
+    "bus": 15,
+    "motorcycle": 8
+   },
+   "subject_is_ego": 46,
+   "other_is_ego": 64,
+   "events_without_ego": 764,
+   "unique_manoeuvres(cutter,time)": 868,
+   "param_median": {
+    "v_start": 8.62,
+    "gap_m": 9.45,
+    "thw_s": 1.28,
+    "ttc_min_s": 4.38
+   }
+  },
+  "pedestrian_crossing": {
+   "count": 262,
+   "scenes_with_event": 208,
+   "by_subject_type": {
+    "car": 257,
+    "motorcycle": 5
+   },
+   "by_other_type": {
+    "pedestrian": 262
+   },
+   "subject_is_ego": 15,
+   "other_is_ego": 0,
+   "events_without_ego": 247,
+   "unique_pedestrians": 252,
+   "by_category": {
+    "stopped_vehicle": 164,
+    "path_conflict": 98
+   },
+   "param_median": {
+    "v_start": 0.1,
+    "gap_m": 4.46,
+    "pet_s": 3.23
+   }
+  }
+ },
+ "merged_from_shards": 4
+}

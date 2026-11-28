@@ -1,0 +1,100 @@
+{
+ "scenes": 64,
+ "actors_raw": 15462,
+ "actors_out(after split)": 15365,
+ "actors_dropped": 123,
+ "dropped_by_reason": {
+  "too_short": 105,
+  "rider_as_pedestrian": 9,
+  "ghost_duplicate": 6,
+  "speed_implausible": 3
+ },
+ "tracks_split": 25,
+ "actors_with_fix": {
+  "parked": 4449,
+  "yaw_flip_fixed": 350,
+  "type_size_mismatch": 1319,
+  "yaw_frames_fixed": 335,
+  "bad_frames_flagged": 217,
+  "yaw_from_motion": 22,
+  "relabel_ped_to_bicycle": 48,
+  "split_gap": 44,
+  "noisy_kinematics": 3
+ },
+ "scenes_with_>=1_dropped_actor (scene kept)": 36,
+ "scenes_without_any_usable_actor": 0,
+ "events": {
+  "hard_braking": {
+   "count": 2,
+   "scenes_with_event": 2,
+   "by_subject_type": {
+    "car": 1,
+    "motorcycle": 1
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 2,
+   "param_median": {
+    "v_start": 4.87,
+    "a_min": -3.92,
+    "dv": 4.05
+   }
+  },
+  "cut_in": {
+   "count": 195,
+   "scenes_with_event": 57,
+   "by_subject_type": {
+    "motorcycle": 122,
+    "car": 38,
+    "tricycle": 27,
+    "bus": 5,
+    "truck": 3
+   },
+   "by_other_type": {
+    "motorcycle": 131,
+    "car": 45,
+    "tricycle": 17,
+    "bus": 1,
+    "truck": 1
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 195,
+   "unique_manoeuvres(cutter,time)": 192,
+   "param_median": {
+    "v_start": 3.73,
+    "gap_m": 4.27,
+    "thw_s": 1.19,
+    "ttc_min_s": 1.25
+   }
+  },
+  "pedestrian_crossing": {
+   "count": 393,
+   "scenes_with_event": 57,
+   "by_subject_type": {
+    "motorcycle": 248,
+    "car": 107,
+    "tricycle": 31,
+    "bus": 6,
+    "truck": 1
+   },
+   "by_other_type": {
+    "pedestrian": 393
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 393,
+   "unique_pedestrians": 328,
+   "by_category": {
+    "path_conflict": 200,
+    "stopped_vehicle": 193
+   },
+   "param_median": {
+    "v_start": 0.75,
+    "gap_m": 3.81,
+    "pet_s": 2.89
+   }
+  }
+ },
+ "runtime_s": 784.5
+}

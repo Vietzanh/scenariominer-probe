@@ -1,0 +1,3 @@
+log_id,event,subject,subject_type,subject_is_ego,other,other_type,other_is_ego,f_start,f_key,f_end,v_start,v_other,gap_m,thw_s,ttc_min_s,from_side
+VNTraffic,cut_in,1#0,car,False,9,motorcycle,False,0,9,14,3.49,7.59,1.74,0.5,,left
+VNTraffic,cut_in,43#1,car,False,54#1,motorcycle,False,105,125,132,3.64,4.73,2.09,0.57,,left

@@ -1,0 +1,24 @@
+# Whitelist: chỉ đưa code + tài liệu + kết quả nhỏ lên git. Dataset / output nặng nằm ngoài repo.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/*.md
+!/scenario_probe/
+!/processed/
+
+# processed/: chỉ giữ thống kê, summary, events.csv và hình minh hoạ
+/processed/*
+!/processed/dataset_stats.csv
+!/processed/dataset_stats.md
+!/processed/*/
+/processed/*_shard*/
+/processed/uit_prep/
+/processed/esmini/
+/processed/*/*
+!/processed/*/summary.json
+!/processed/*/events.csv
+!/processed/*/fig_*.png
+
+__pycache__/
+*.pyc

@@ -1,0 +1,108 @@
+{
+ "scenes": 273,
+ "actors_raw": 23437,
+ "actors_out(after split)": 20789,
+ "actors_dropped": 2785,
+ "dropped_by_reason": {
+  "too_short": 2606,
+  "ghost_duplicate": 155,
+  "rider_as_pedestrian": 24
+ },
+ "tracks_split": 129,
+ "actors_with_fix": {
+  "noisy_track_smoothed": 18364,
+  "yaw_from_motion": 20138,
+  "type_size_mismatch": 1572,
+  "parked": 233,
+  "dims_default": 871,
+  "yaw_flip_fixed": 110,
+  "dims_fixed_impossible": 600,
+  "relabel_ped_to_bicycle": 9,
+  "noisy_kinematics": 17,
+  "bad_frames_flagged": 11,
+  "split_gap": 145,
+  "split_jump": 2
+ },
+ "scenes_with_>=1_dropped_actor (scene kept)": 262,
+ "scenes_without_any_usable_actor": 0,
+ "events": {
+  "hard_braking": {
+   "count": 45,
+   "scenes_with_event": 41,
+   "by_subject_type": {
+    "motorcycle": 24,
+    "car": 12,
+    "bus": 8,
+    "truck": 1
+   },
+   "by_other_type": {
+    "motorcycle": 13,
+    "car": 2
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 45,
+   "param_median": {
+    "v_start": 7.04,
+    "a_min": -4.02,
+    "dv": 5.1,
+    "gap_m": 18.64,
+    "thw_s": 3.04
+   }
+  },
+  "cut_in": {
+   "count": 8646,
+   "scenes_with_event": 249,
+   "by_subject_type": {
+    "motorcycle": 7829,
+    "car": 526,
+    "truck": 175,
+    "tricycle": 62,
+    "bus": 54
+   },
+   "by_other_type": {
+    "motorcycle": 7309,
+    "car": 835,
+    "truck": 344,
+    "bus": 95,
+    "tricycle": 63
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 8646,
+   "unique_manoeuvres(cutter,time)": 6937,
+   "param_median": {
+    "v_start": 4.67,
+    "gap_m": 5.2,
+    "thw_s": 1.17,
+    "ttc_min_s": -0.34
+   }
+  },
+  "pedestrian_crossing": {
+   "count": 109,
+   "scenes_with_event": 41,
+   "by_subject_type": {
+    "motorcycle": 97,
+    "car": 11,
+    "truck": 1
+   },
+   "by_other_type": {
+    "pedestrian": 109
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 109,
+   "unique_pedestrians": 73,
+   "by_category": {
+    "path_conflict": 108,
+    "stopped_vehicle": 1
+   },
+   "param_median": {
+    "v_start": 6.05,
+    "gap_m": 16.17,
+    "pet_s": 2.67
+   }
+  }
+ },
+ "runtime_s": 898.8
+}

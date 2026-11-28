@@ -1,0 +1,50 @@
+{
+ "scenes": 1,
+ "actors_raw": 83,
+ "actors_out(after split)": 110,
+ "actors_dropped": 58,
+ "dropped_by_reason": {
+  "too_short": 58
+ },
+ "tracks_split": 45,
+ "actors_with_fix": {
+  "split_gap": 77,
+  "filled": 44,
+  "noisy_track_smoothed": 109,
+  "yaw_from_motion": 110,
+  "dims_default": 110,
+  "yaw_flip_fixed": 6,
+  "parked": 20,
+  "noisy_kinematics": 1
+ },
+ "scenes_with_>=1_dropped_actor (scene kept)": 1,
+ "scenes_without_any_usable_actor": 0,
+ "events": {
+  "hard_braking": {
+   "count": 0
+  },
+  "cut_in": {
+   "count": 2,
+   "scenes_with_event": 1,
+   "by_subject_type": {
+    "car": 2
+   },
+   "by_other_type": {
+    "motorcycle": 2
+   },
+   "subject_is_ego": 0,
+   "other_is_ego": 0,
+   "events_without_ego": 2,
+   "unique_manoeuvres(cutter,time)": 2,
+   "param_median": {
+    "v_start": 3.57,
+    "gap_m": 1.92,
+    "thw_s": 0.53
+   }
+  },
+  "pedestrian_crossing": {
+   "count": 0
+  }
+ },
+ "runtime_s": 1.3
+}
